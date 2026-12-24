@@ -1,0 +1,795 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RAWDTYY ♡ — A Little Universe Just For You</title>
+  <meta name="description" content="A personal digital scrapbook and birthday gift made with endless love for Rawdtyy." />
+  <meta name="theme-color" content="#5c1d2e" />
+
+  <!-- Editorial serif, clean body sans, playful handwriting & Egyptian Arabic fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Caveat:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=DM+Sans:wght@400;500;600&family=Marhey:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;1,400;1,600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Subtle top scroll progress bar -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Delicate film grain overlay -->
+  <div class="film-grain" aria-hidden="true"></div>
+
+  <!-- Floating scrapbook navigation -->
+  <header class="site-header" id="siteHeader">
+    <div class="nav-shell">
+      <button type="button" class="brand-mark" id="brandSecretBtn" aria-label="Rawdtyy home and secret surprise">
+        <span class="brand-serif">Rawdtyy</span>
+        <span class="brand-heart" aria-hidden="true">♡</span>
+      </button>
+
+      <nav class="nav-links" id="navLinks" aria-label="Page sections">
+        <a href="#entrance">Home</a>
+        <a href="#story">Story</a>
+        <a href="#lore">Lore</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#safe-place">Safe Place</a>
+        <a href="#letter">Letter</a>
+        <a href="#surprise">Surprise</a>
+      </nav>
+
+      <button type="button" class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks" aria-label="Toggle navigation menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- ============================================================
+         SECTION 01 — THE ENTRANCE
+         ============================================================ -->
+    <section class="section entrance-section" id="entrance" aria-labelledby="entranceTitle">
+      <!-- Subtle decorative background stars & paper marks -->
+      <div class="floating-layer" aria-hidden="true">
+        <svg class="float-doodle doodle-star-1" viewBox="0 0 32 32" fill="none">
+          <path d="M16 2L19.1 12.2L29.5 16L19.1 19.8L16 30L12.9 19.8L2.5 16L12.9 12.2L16 2Z" fill="currentColor"/>
+        </svg>
+        <svg class="float-doodle doodle-star-2" viewBox="0 0 28 28" fill="none">
+          <path d="M14 2C14.7 9.3 18.7 13.3 26 14C18.7 14.7 14.7 18.7 14 26C13.3 18.7 9.3 14.7 2 14C9.3 13.3 13.3 9.3 14 2Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+        </svg>
+        <svg class="float-doodle doodle-swirl" viewBox="0 0 90 48" fill="none">
+          <path d="M4 36C18 12 36 8 46 22C54 33 44 42 36 37C29 33 34 21 48 16C62 11 76 14 86 8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="3 4"/>
+        </svg>
+        <span class="paper-dot dot-1"></span>
+        <span class="paper-dot dot-2"></span>
+        <span class="paper-dot dot-3"></span>
+      </div>
+
+      <div class="container entrance-grid">
+        <div class="entrance-copy">
+          <div class="stamp-row">
+            <span class="eyebrow-tag">A Digital Scrapbook · Birthday Edition</span>
+            <span class="arabic-stamp" dir="rtl" lang="ar">كل سنة وإنتِ طيبة</span>
+          </div>
+
+          <h1 id="entranceTitle" class="hero-title">
+            Hey, <span class="title-italic">Rawdtyy!</span>
+          </h1>
+
+          <p class="hero-subtitle">
+            Someone made a little universe just for you.
+          </p>
+
+          <p class="hand-note hero-hand-note">
+            filled with our favorite photos, zero context inside jokes, and all the love I never fit into a text.
+          </p>
+
+          <div class="hero-actions">
+            <button type="button" class="btn-primary open-universe-btn" id="openUniverseBtn">
+              <span class="btn-text">Open your little universe</span>
+              <span class="btn-heart" aria-hidden="true">♡</span>
+              <span class="btn-glow" aria-hidden="true"></span>
+            </button>
+          </div>
+
+          <div class="tiny-meta-strip">
+            <span>07 chapters</span>
+            <span aria-hidden="true">·</span>
+            <span>10 memories</span>
+            <span aria-hidden="true">·</span>
+            <span>4 sealed lore cards</span>
+          </div>
+        </div>
+
+        <!-- Scrapbook overlapping photo composition -->
+        <div class="entrance-collage" aria-label="Featured photo collage of Rawdtyy">
+          <div class="collage-backdrop-paper" aria-hidden="true"></div>
+
+          <!-- Secondary tucked Polaroid -->
+          <figure class="polaroid hero-polaroid-back js-lightbox-trigger" data-photo-index="5" tabindex="0" role="button" aria-label="View photo 6 in full size">
+            <span class="washi-tape washi-sage washi-top-right" aria-hidden="true"></span>
+            <div class="polaroid-img-wrap">
+              <img src="assets/photos/photo-06.jpg" alt="Rawdtyy smiling warmly at a café table" loading="eager" style="object-position: 50% 38%;" />
+            </div>
+            <figcaption class="polaroid-caption">soft smile energy</figcaption>
+          </figure>
+
+          <!-- Main centerpiece Polaroid -->
+          <figure class="polaroid hero-polaroid-main js-lightbox-trigger" data-photo-index="0" tabindex="0" role="button" aria-label="View photo 1 in full size">
+            <span class="washi-tape washi-pink washi-top-center" aria-hidden="true"></span>
+            <span class="photo-corner corner-tl" aria-hidden="true"></span>
+            <span class="photo-corner corner-br" aria-hidden="true"></span>
+            <div class="polaroid-img-wrap">
+              <img src="assets/photos/photo-01.jpg" alt="Rawdtyy smiling outdoors on a bright afternoon" loading="eager" style="object-position: 50% 34%;" />
+            </div>
+            <figcaption class="polaroid-caption">
+              <span>the birthday girl ♡</span>
+              <span class="caption-tag">vol. 01</span>
+            </figcaption>
+          </figure>
+
+          <!-- Corner peek snapshot -->
+          <figure class="polaroid polaroid-mini hero-polaroid-peek js-lightbox-trigger" data-photo-index="8" tabindex="0" role="button" aria-label="View photo 9 in full size">
+            <span class="washi-tape washi-rose washi-top-left" aria-hidden="true"></span>
+            <div class="polaroid-img-wrap">
+              <img src="assets/photos/photo-09.jpg" alt="Mirror selfie in a hanging macramé chair framed by pink flowers" loading="eager" style="object-position: 50% 48%;" />
+            </div>
+          </figure>
+
+          <!-- Handwritten floating sticker -->
+          <div class="sticker-note hero-sticker" aria-hidden="true">
+            <span>open with a smile</span>
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none">
+              <path d="M12 3l2.2 5.7L20 11l-5.8 2.3L12 19l-2.2-5.7L4 11l5.8-2.3L12 3z" fill="currentColor"/>
+            </svg>
+          </div>
+        </div>
+      </div>
+
+      <!-- Subtle scroll hint -->
+      <a href="#story" class="scroll-cue" aria-label="Scroll down to Our Story">
+        <span>scroll</span>
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5">
+          <path d="M12 5v14M6 13l6 6 6-6" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </a>
+
+      <!-- Torn paper divider -->
+      <div class="torn-divider divider-to-cream" aria-hidden="true">
+        <svg viewBox="0 0 1440 60" preserveAspectRatio="none">
+          <path d="M0,28 L42,19 L89,33 L140,16 L195,30 L254,18 L312,35 L368,20 L428,29 L488,14 L548,32 L606,18 L664,34 L722,19 L782,30 L842,14 L904,31 L966,18 L1026,34 L1088,16 L1146,31 L1208,18 L1268,35 L1326,21 L1386,32 L1440,18 L1440,60 L0,60 Z" fill="#fcf7f1"/>
+        </svg>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SECTION 02 — OUR STORY
+         ============================================================ -->
+    <section class="section story-section" id="story" aria-labelledby="storyTitle">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="chapter-pill">Chapter 01 · Our Story</span>
+          <h2 id="storyTitle">It started with a number...</h2>
+          <p class="section-lead">
+            No dramatic plot twist. No movie soundtrack. Just school, one confident move, and a friendship that quietly became home.
+          </p>
+        </div>
+
+        <div class="scrapbook-timeline">
+          <div class="timeline-line" aria-hidden="true"></div>
+
+          <!-- Milestone 01 -->
+          <article class="timeline-item timeline-left reveal">
+            <div class="timeline-marker"><span>01</span></div>
+            <div class="paper-note timeline-card">
+              <span class="note-tag">the very beginning</span>
+              <h3>Day one energy</h3>
+              <p>
+                We met back at school—and the very first time you ever saw me, you didn’t even hesitate. You just asked for my phone number. Honestly, iconic from frame one.
+              </p>
+              <span class="hand-margin">no warm-up needed, apparently.</span>
+            </div>
+            <figure class="polaroid timeline-photo photo-tilt-left js-lightbox-trigger" data-photo-index="1" tabindex="0" role="button" aria-label="View photo 2 in full size">
+              <span class="washi-tape washi-pink washi-top-center" aria-hidden="true"></span>
+              <span class="photo-corner corner-tl" aria-hidden="true"></span>
+              <span class="photo-corner corner-br" aria-hidden="true"></span>
+              <div class="polaroid-img-wrap">
+                <img src="assets/photos/photo-02.jpg" alt="Full-length outdoor portrait of Rawdtyy smiling" loading="lazy" style="object-position: 50% 30%;" />
+              </div>
+              <figcaption class="polaroid-caption">quietly unforgettable</figcaption>
+            </figure>
+          </article>
+
+          <!-- Milestone 02 -->
+          <article class="timeline-item timeline-right reveal">
+            <div class="timeline-marker"><span>02</span></div>
+            <div class="paper-note note-blush timeline-card">
+              <span class="note-tag">somewhere along the way</span>
+              <h3>Ordinary days got louder</h3>
+              <p>
+                Somewhere between regular school days, endless talking, and completely ridiculous situations, everything started feeling lighter just because you were there to laugh through it with me.
+              </p>
+              <span class="hand-margin">the best kind of chaos.</span>
+            </div>
+            <figure class="polaroid timeline-photo photo-tilt-right js-lightbox-trigger" data-photo-index="2" tabindex="0" role="button" aria-label="View photo 3 in full size">
+              <span class="washi-tape washi-sage washi-top-right" aria-hidden="true"></span>
+              <div class="polaroid-img-wrap">
+                <img src="assets/photos/photo-03.jpg" alt="Rawdtyy outdoors in front of sunlit greenery wearing blue" loading="lazy" style="object-position: 50% 18%;" />
+              </div>
+              <figcaption class="polaroid-caption">pure sunlight energy</figcaption>
+            </figure>
+          </article>
+
+          <!-- Milestone 03 -->
+          <article class="timeline-item timeline-left reveal">
+            <div class="timeline-marker"><span>03</span></div>
+            <div class="paper-note note-lined timeline-card">
+              <span class="note-tag">the quiet upgrade</span>
+              <h3>From school friend to sister</h3>
+              <p>
+                There wasn’t a single date written on a calendar for when it happened. You just quietly became more than a friend—my sister, my constant, my own little shelter whenever life gets noisy.
+              </p>
+              <!-- Hidden Easter Egg Star -->
+              <button type="button" class="secret-star-btn" id="storySecretBtn" aria-expanded="false" aria-label="Tap hidden star note">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
+                  <path d="M12 2l2.6 6.4L21 11l-6.4 2.6L12 20l-2.6-6.4L3 11l6.4-2.6L12 2z"/>
+                </svg>
+                <span>psst...</span>
+              </button>
+              <p class="secret-inline-note" id="storySecretNote" hidden>
+                Still the best phone number I ever gave out. Not even close. ♡
+              </p>
+            </div>
+            <div class="torn-ticket timeline-ephemera" aria-hidden="true">
+              <div class="ticket-inner">
+                <span class="ticket-label">ADMIT TWO · LIFETIME</span>
+                <span class="ticket-big">School → Family</span>
+                <span class="ticket-arabic" dir="rtl" lang="ar">عشرة عمر وضحك</span>
+                <span class="ticket-foot">no expiration date</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Milestone 04 -->
+          <article class="timeline-item timeline-center reveal">
+            <div class="timeline-marker"><span>04</span></div>
+            <div class="paper-note note-burgundy-edge timeline-wide-note">
+              <span class="note-tag">right now</span>
+              <h3>Still laughing at our own archive</h3>
+              <p>
+                Even on the worst days, I can open our group chat, scroll through our saved messages, and suddenly laugh so hard I completely forget what was bothering me. Here’s to every version of us—past, present, and whatever ridiculous story is coming next.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Torn edge to Lore grid paper -->
+    <div class="torn-divider divider-to-lore" aria-hidden="true">
+      <svg viewBox="0 0 1440 54" preserveAspectRatio="none">
+        <path d="M0,18 L52,32 L108,14 L172,30 L236,16 L296,35 L358,20 L422,30 L488,12 L554,28 L618,16 L680,34 L744,18 L810,29 L876,14 L938,31 L1002,16 L1068,35 L1132,19 L1196,32 L1260,15 L1322,30 L1384,18 L1440,26 L1440,54 L0,54 Z" fill="#f7e8ea"/>
+      </svg>
+    </div>
+
+    <!-- ============================================================
+         SECTION 03 — THE LORE (4 Separate Mystery Cards)
+         ============================================================ -->
+    <section class="section lore-section" id="lore" aria-labelledby="loreTitle">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="chapter-pill">Chapter 02 · The Lore</span>
+          <h2 id="loreTitle">Things that deserve their own museum.</h2>
+          <p class="section-lead">
+            Four completely separate exhibits. Zero explanations provided to outsiders. Tap each card to unseal its note.
+          </p>
+          <div class="lore-progress-badge" id="loreProgressBadge" aria-live="polite">
+            <span class="progress-dot" aria-hidden="true"></span>
+            <span id="loreCounterText">0 / 4 exhibits unsealed</span>
+          </div>
+        </div>
+
+        <div class="lore-grid">
+          <!-- Card 1: The Tree — الشجرة -->
+          <button type="button" class="lore-card lore-tree reveal" data-lore-id="tree" aria-expanded="false">
+            <span class="washi-tape washi-sage washi-top-center" aria-hidden="true"></span>
+            <span class="lore-card-inner">
+              <span class="lore-face lore-front">
+                <span class="exhibit-code">EXHIBIT NO. 01</span>
+                <span class="lore-illustration" aria-hidden="true">
+                  <svg viewBox="0 0 80 80" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M40 68V42"/>
+                    <path d="M32 68h16"/>
+                    <path d="M40 50c-6-2-10-6-12-10"/>
+                    <path d="M40 46c7-3 11-7 13-11"/>
+                    <circle cx="40" cy="28" r="16"/>
+                    <path d="M27 32c-4 1-8 5-7 10 2 5 7 7 12 6"/>
+                    <path d="M53 32c4 1 8 5 7 10-2 5-7 7-12 6"/>
+                    <path d="M34 23c2-2 5-3 7-2"/>
+                  </svg>
+                </span>
+                <span class="lore-title-en">The Tree</span>
+                <span class="lore-title-ar" dir="rtl" lang="ar">الشجرة</span>
+                <span class="lore-hint">tap to unseal ↻</span>
+              </span>
+              <span class="lore-face lore-back">
+                <span class="exhibit-code">UNSEALED NOTE</span>
+                <span class="lore-back-ar" dir="rtl" lang="ar">الشجرة</span>
+                <span class="lore-reveal-text">“Some things are better left unexplained.”</span>
+                <span class="lore-stamp-pill">classified</span>
+                <span class="lore-hint">tap to seal again ↺</span>
+              </span>
+            </span>
+          </button>
+
+          <!-- Card 2: The Bucket — الجردل -->
+          <button type="button" class="lore-card lore-bucket reveal" data-lore-id="bucket" aria-expanded="false">
+            <span class="washi-tape washi-rose washi-top-right" aria-hidden="true"></span>
+            <span class="lore-card-inner">
+              <span class="lore-face lore-front">
+                <span class="exhibit-code">EXHIBIT NO. 02</span>
+                <span class="lore-illustration" aria-hidden="true">
+                  <svg viewBox="0 0 80 80" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M20 30c0-10 40-10 40 0"/>
+                    <path d="M18 30h44l-6 34a4 4 0 0 1-4 3H28a4 4 0 0 1-4-3L18 30z"/>
+                    <ellipse cx="40" cy="30" rx="22" ry="5"/>
+                    <path d="M29 44h22" stroke-dasharray="2 3"/>
+                    <path d="M31 53h18" stroke-dasharray="2 3"/>
+                  </svg>
+                </span>
+                <span class="lore-title-en">The Bucket</span>
+                <span class="lore-title-ar" dir="rtl" lang="ar">الجردل</span>
+                <span class="lore-hint">tap to unseal ↻</span>
+              </span>
+              <span class="lore-face lore-back">
+                <span class="exhibit-code">UNSEALED NOTE</span>
+                <span class="lore-back-ar" dir="rtl" lang="ar">الجردل</span>
+                <span class="lore-reveal-text">“Still not over this one.”</span>
+                <span class="lore-stamp-pill">no questions</span>
+                <span class="lore-hint">tap to seal again ↺</span>
+              </span>
+            </span>
+          </button>
+
+          <!-- Card 3: مخرج مصايبي -->
+          <button type="button" class="lore-card lore-director reveal" data-lore-id="director" aria-expanded="false">
+            <span class="washi-tape washi-gold washi-top-left" aria-hidden="true"></span>
+            <span class="lore-card-inner">
+              <span class="lore-face lore-front">
+                <span class="exhibit-code">EXHIBIT NO. 03</span>
+                <span class="lore-illustration" aria-hidden="true">
+                  <svg viewBox="0 0 80 80" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="14" y="34" width="52" height="32" rx="4"/>
+                    <path d="M14 34l48-13-3-9-48 13 3 9z"/>
+                    <path d="M26 21l6 9"/>
+                    <path d="M40 17l6 9"/>
+                    <path d="M52 14l6 8"/>
+                    <path d="M34 46l13 7-13 7V46z" fill="currentColor" opacity="0.22"/>
+                  </svg>
+                </span>
+                <span class="lore-title-ar lore-title-solo" dir="rtl" lang="ar">مخرج مصايبي</span>
+                <span class="lore-subtitle-mini">a separate chapter</span>
+                <span class="lore-hint">tap to unseal ↻</span>
+              </span>
+              <span class="lore-face lore-back">
+                <span class="exhibit-code">UNSEALED NOTE</span>
+                <span class="lore-back-ar" dir="rtl" lang="ar">مخرج مصايبي</span>
+                <span class="lore-reveal-text">“An iconic piece of our history.”</span>
+                <span class="lore-stamp-pill">hall of fame</span>
+                <span class="lore-hint">tap to seal again ↺</span>
+              </span>
+            </span>
+          </button>
+
+          <!-- Card 4: Exact Quote — "إحنا أخوات و فانز بس 😂" -->
+          <button type="button" class="lore-card lore-quote reveal" data-lore-id="quote" aria-expanded="false">
+            <span class="washi-tape washi-pink washi-top-center" aria-hidden="true"></span>
+            <span class="lore-card-inner">
+              <span class="lore-face lore-front">
+                <span class="exhibit-code">EXHIBIT NO. 04</span>
+                <span class="quote-marks" aria-hidden="true">“</span>
+                <span class="lore-exact-quote" dir="rtl" lang="ar">"إحنا أخوات و فانز بس 😂"</span>
+                <span class="lore-subtitle-mini">exact archived quote</span>
+                <span class="lore-hint">tap to unseal ↻</span>
+              </span>
+              <span class="lore-face lore-back">
+                <span class="exhibit-code">UNSEALED NOTE</span>
+                <span class="lore-back-quote" dir="rtl" lang="ar">"إحنا أخوات و فانز بس 😂"</span>
+                <span class="lore-reveal-text">“Only we understand the lore.”</span>
+                <span class="lore-stamp-pill">untouchable</span>
+                <span class="lore-hint">tap to seal again ↺</span>
+              </span>
+            </span>
+          </button>
+        </div>
+
+        <!-- Unlocked secret banner when all 4 cards are flipped -->
+        <div class="lore-unlocked-banner" id="loreUnlockedBanner" hidden aria-live="polite">
+          <span class="unlocked-spark" aria-hidden="true">✦</span>
+          <p>
+            <strong>All 4 exhibits unsealed!</strong> Official Certified Lore Keeper status unlocked. Still not telling anyone else what any of this means. ♡
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Torn edge back to warm cream -->
+    <div class="torn-divider divider-to-cream" aria-hidden="true">
+      <svg viewBox="0 0 1440 54" preserveAspectRatio="none">
+        <path d="M0,26 L60,14 L124,30 L186,16 L248,34 L314,18 L378,28 L440,12 L506,30 L570,15 L636,34 L702,19 L768,31 L834,14 L898,29 L964,18 L1030,35 L1094,17 L1160,31 L1224,15 L1290,32 L1356,19 L1440,28 L1440,54 L0,54 Z" fill="#fcf7f1"/>
+      </svg>
+    </div>
+
+    <!-- ============================================================
+         SECTION 04 — THE LAUGHING GALLERY
+         ============================================================ -->
+    <section class="section gallery-section" id="gallery" aria-labelledby="galleryTitle">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="chapter-pill">Chapter 03 · Photo Scrapbook</span>
+          <h2 id="galleryTitle">Us, in our natural habitat.</h2>
+          <p class="section-lead">
+            A messy, favorite-person memory book. Tap any photo to see it in full size and flip through all ten frames.
+          </p>
+          <button type="button" class="btn-outline slideshow-launch-btn" id="openGalleryFirstBtn">
+            Open full-size gallery (10 photos)
+          </button>
+        </div>
+
+        <!-- 1. Featured Vintage 2-Frame Filmstrip (Consecutive laughing frames) -->
+        <div class="gallery-filmstrip-row reveal">
+          <div class="filmstrip-frame">
+            <div class="film-holes film-holes-top" aria-hidden="true"></div>
+            <div class="film-frames-inner">
+              <figure class="film-shot js-lightbox-trigger" data-photo-index="6" tabindex="0" role="button" aria-label="View photo 7 in full size">
+                <img src="assets/photos/photo-07.jpg" alt="Rawdtyy laughing in front of a vintage gallery wall and antique clock" loading="lazy" style="object-position: 50% 35%;" />
+                <figcaption>
+                  <span class="film-num">FRAME 07A</span>
+                  <span>laughing mid-second</span>
+                </figcaption>
+              </figure>
+              <figure class="film-shot js-lightbox-trigger" data-photo-index="7" tabindex="0" role="button" aria-label="View photo 8 in full size">
+                <img src="assets/photos/photo-08.jpg" alt="Rawdtyy turned slightly and laughing in front of an antique clock" loading="lazy" style="object-position: 50% 35%;" />
+                <figcaption>
+                  <span class="film-num">FRAME 07B</span>
+                  <span>still laughing</span>
+                </figcaption>
+              </figure>
+            </div>
+            <div class="film-holes film-holes-bottom" aria-hidden="true"></div>
+          </div>
+
+          <aside class="sticky-note-cluster" aria-label="Notes about our laughter">
+            <div class="sticky-note sticky-pink">
+              <span class="sticky-pin" aria-hidden="true"></span>
+              <p>I love that a terrible day doesn’t stand a chance once we start laughing over our saved messages.</p>
+            </div>
+            <div class="sticky-note sticky-cream">
+              <span class="sticky-pin sticky-pin-gold" aria-hidden="true"></span>
+              <p class="sticky-arabic" dir="rtl" lang="ar">ضحكتك بتصلح المزاج فورًا</p>
+              <span class="sticky-sub">even the most ordinary days become memories with you.</span>
+            </div>
+          </aside>
+        </div>
+
+        <!-- 2. Editorial Showcase Row (Cafe pouf + Bougainvillea mirror selfie + handwritten note) -->
+        <div class="gallery-editorial-row reveal">
+          <figure class="editorial-photo-card photo-tilt-slight-left js-lightbox-trigger" data-photo-index="4" tabindex="0" role="button" aria-label="View photo 5 in full size">
+            <span class="washi-tape washi-gold washi-top-center" aria-hidden="true"></span>
+            <div class="editorial-photo-wrap">
+              <img src="assets/photos/photo-05.jpg" alt="Rawdtyy seated on a cream lounge chair with sunglasses on her head" loading="lazy" style="object-position: 50% 34%;" />
+            </div>
+            <figcaption class="polaroid-caption">
+              <span>main character energy, always</span>
+              <span class="caption-tag">05</span>
+            </figcaption>
+          </figure>
+
+          <div class="editorial-center-note">
+            <span class="hand-doodle-label">note to self</span>
+            <p class="editorial-quote-line">
+              Ridiculous inside jokes, zero explanation needed, and a talent for turning normal afternoons into stories we still bring up.
+            </p>
+            <div class="mini-stamp-line">
+              <span class="tiny-star" aria-hidden="true">✦</span>
+              <span>certified favorite human</span>
+            </div>
+          </div>
+
+          <figure class="editorial-photo-card photo-tilt-slight-right js-lightbox-trigger" data-photo-index="8" tabindex="0" role="button" aria-label="View photo 9 in full size">
+            <span class="washi-tape washi-pink washi-top-left" aria-hidden="true"></span>
+            <div class="editorial-photo-wrap">
+              <img src="assets/photos/photo-09.jpg" alt="Mirror selfie in a hanging woven chair framed by magenta flowers" loading="lazy" style="object-position: 50% 48%;" />
+            </div>
+            <figcaption class="polaroid-caption">
+              <span>pink frames suit you</span>
+              <span class="caption-tag">09</span>
+            </figcaption>
+          </figure>
+        </div>
+
+        <!-- 3. Messy-but-Beautiful Scrapbook Wall (remaining 6 photos so ALL 10 are displayed in Gallery!) -->
+        <div class="scrapbook-wall reveal">
+          <figure class="polaroid wall-item wall-a js-lightbox-trigger" data-photo-index="0" tabindex="0" role="button" aria-label="View photo 1 in full size">
+            <span class="washi-tape washi-rose washi-top-center" aria-hidden="true"></span>
+            <div class="polaroid-img-wrap">
+              <img src="assets/photos/photo-01.jpg" alt="Rawdtyy smiling outdoors on a street" loading="lazy" style="object-position: 50% 34%;" />
+            </div>
+            <figcaption class="polaroid-caption">instant mood boost</figcaption>
+          </figure>
+
+          <figure class="polaroid wall-item wall-b js-lightbox-trigger" data-photo-index="5" tabindex="0" role="button" aria-label="View photo 6 in full size">
+            <span class="photo-corner corner-tr" aria-hidden="true"></span>
+            <span class="photo-corner corner-bl" aria-hidden="true"></span>
+            <div class="polaroid-img-wrap">
+              <img src="assets/photos/photo-06.jpg" alt="Rawdtyy smiling at a café table with warm glowing leaves behind" loading="lazy" style="object-position: 50% 38%;" />
+            </div>
+            <figcaption class="polaroid-caption">one of the good ones</figcaption>
+          </figure>
+
+          <figure class="polaroid wall-item wall-c js-lightbox-trigger" data-photo-index="2" tabindex="0" role="button" aria-label="View photo 3 in full size">
+            <span class="washi-tape washi-sage washi-top-right" aria-hidden="true"></span>
+            <div class="polaroid-img-wrap">
+              <img src="assets/photos/photo-03.jpg" alt="Rawdtyy standing smiling outdoors in blue cardigan" loading="lazy" style="object-position: 50% 18%;" />
+            </div>
+            <figcaption class="polaroid-caption">brightest energy</figcaption>
+          </figure>
+
+          <figure class="polaroid wall-item wall-d js-lightbox-trigger" data-photo-index="3" tabindex="0" role="button" aria-label="View photo 4 in full size">
+            <span class="washi-tape washi-gold washi-top-left" aria-hidden="true"></span>
+            <div class="polaroid-img-wrap">
+              <img src="assets/photos/photo-04.jpg" alt="Rawdtyy sitting and smiling on a warm sofa" loading="lazy" style="object-position: 50% 32%;" />
+            </div>
+            <figcaption class="polaroid-caption">cozy corner smile</figcaption>
+          </figure>
+
+          <figure class="polaroid wall-item wall-e js-lightbox-trigger" data-photo-index="1" tabindex="0" role="button" aria-label="View photo 2 in full size">
+            <span class="photo-corner corner-tl" aria-hidden="true"></span>
+            <span class="photo-corner corner-br" aria-hidden="true"></span>
+            <div class="polaroid-img-wrap">
+              <img src="assets/photos/photo-02.jpg" alt="Full-length outdoor portrait of Rawdtyy smiling" loading="lazy" style="object-position: 50% 30%;" />
+            </div>
+            <figcaption class="polaroid-caption">calm &amp; effortless</figcaption>
+          </figure>
+
+          <figure class="polaroid wall-item wall-f js-lightbox-trigger" data-photo-index="9" tabindex="0" role="button" aria-label="View photo 10 in full size">
+            <span class="washi-tape washi-pink washi-top-center" aria-hidden="true"></span>
+            <div class="polaroid-img-wrap">
+              <img src="assets/photos/photo-10.jpg" alt="Close-up warm portrait of Rawdtyy indoors" loading="lazy" style="object-position: 50% 28%;" />
+            </div>
+            <figcaption class="polaroid-caption">always effortlessly pretty</figcaption>
+          </figure>
+        </div>
+
+        <p class="gallery-footer-hint">
+          <span>Every single one of our ten favorite frames is here — tap any photo to zoom in.</span>
+        </p>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SECTION 05 — MY SAFE PLACE
+         ============================================================ -->
+    <section class="section safe-place-section" id="safe-place" aria-labelledby="safeTitle">
+      <div class="container safe-grid">
+        <div class="safe-text reveal">
+          <span class="chapter-pill pill-soft">Chapter 04 · My Safe Place</span>
+          <h2 id="safeTitle">Some people feel like home.</h2>
+
+          <p class="safe-paragraph">
+            There are friends you have fun with, and then there are rare people who quietly turn into shelter. You became the second one for me without even trying.
+          </p>
+          <p class="safe-paragraph">
+            You’re my sister. The person whose presence makes heavy days feel a little lighter, awkward days feel funnier, and chaotic weeks feel survivable. Just knowing you’re in my corner makes the whole world feel softer.
+          </p>
+          <p class="safe-paragraph">
+            I’m endlessly grateful that life put us in the same school, that you asked for my number that day, and that I get to keep growing up beside someone with a heart like yours.
+          </p>
+
+          <div class="safe-signature-line">
+            <span class="hairline" aria-hidden="true"></span>
+            <span class="safe-arabic" dir="rtl" lang="ar">أماني وضحكتي وبيتي التاني</span>
+          </div>
+        </div>
+
+        <div class="safe-triptych reveal" aria-label="Photos of us together">
+          <figure class="arch-frame arch-main js-lightbox-trigger" data-lightbox-group="safe-place" data-photo-index="0" tabindex="0" role="button" aria-label="View photo US 1 in full size">
+            <img src="assets/photos/us-1.jpg" alt="Selfie of us smiling together" loading="lazy" style="object-position: 50% 50%;" />
+          </figure>
+
+          <div class="safe-side-stack">
+            <figure class="soft-frame js-lightbox-trigger" data-lightbox-group="safe-place" data-photo-index="1" tabindex="0" role="button" aria-label="View photo US 2 in full size">
+              <img src="assets/photos/us-2.jpg" alt="Another smiling selfie of us together" loading="lazy" style="object-position: 50% 50%;" />
+            </figure>
+            <figure class="soft-frame js-lightbox-trigger" data-lightbox-group="safe-place" data-photo-index="2" tabindex="0" role="button" aria-label="View photo US 3 in full size">
+              <img src="assets/photos/us-3.jpeg" alt="Night selfie of us smiling together" loading="lazy" style="object-position: 50% 25%;" />
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SECTION 06 — A LETTER TO MY PERSON (Interactive Envelope)
+         ============================================================ -->
+    <section class="section letter-section" id="letter" aria-labelledby="letterTitle">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="chapter-pill">Chapter 05 · A Letter</span>
+          <h2 id="letterTitle">To my Rawdtyy...</h2>
+          <p class="section-lead">
+            Sealed just for you. Tap the wax seal to open the envelope.
+          </p>
+        </div>
+
+        <div class="envelope-stage reveal" id="envelopeStage">
+          <!-- Interactive Envelope Visual (visible when closed, smoothly transitions when opened) -->
+          <div class="envelope-shell" id="envelopeShell">
+            <div class="envelope-back" aria-hidden="true"></div>
+            <div class="envelope-paper-peek" aria-hidden="true">
+              <span class="peek-line"></span>
+              <span class="peek-line short"></span>
+            </div>
+            <div class="envelope-flap" aria-hidden="true"></div>
+            <div class="envelope-front" aria-hidden="true">
+              <div class="envelope-address">
+                <span class="env-label">for my favorite person</span>
+                <span class="env-name">Rawdtyy ♡</span>
+                <span class="env-sub">handle with endless love</span>
+              </div>
+              <div class="postmark-stamp" aria-hidden="true">
+                <span>BY AIR</span>
+                <span>♡</span>
+                <span>BDAY</span>
+              </div>
+            </div>
+
+            <button type="button" class="wax-seal-btn" id="waxSealBtn" aria-expanded="false" aria-controls="letterSheet" aria-label="Open birthday letter envelope">
+              <span class="seal-ring">
+                <span class="seal-monogram">R</span>
+                <span class="seal-heart" aria-hidden="true">♡</span>
+              </span>
+              <span class="seal-prompt">tap seal to open</span>
+            </button>
+          </div>
+
+          <!-- Full Handwritten Stationery Letter -->
+          <article class="letter-sheet" id="letterSheet" hidden aria-label="Birthday letter to Rawdtyy">
+            <span class="washi-tape washi-pink washi-top-center" aria-hidden="true"></span>
+            <div class="letter-header">
+              <span class="letter-salutation">To my Rawdtyy,</span>
+              <span class="letter-stamp-mini" aria-hidden="true">♡</span>
+            </div>
+
+            <div class="letter-body">
+              <p>I don’t think I’ll ever find the perfect words to explain how grateful I am that life brought you into mine.</p>
+
+              <p>We started as school friends, but somewhere along the way, you became so much more than that. You became family. My sister. My own little shelter in a world that can sometimes feel a little too much.</p>
+
+              <p>I love that we have our own little universe of memories, jokes, and moments that probably make absolutely no sense to anyone else.</p>
+
+              <p>I love that even on the worst days, I can open our group chat, scroll through our saved messages, and find myself laughing again.</p>
+
+              <p>Thank you for being part of my life, for all the laughter, for the memories, and for simply being you.</p>
+
+              <p>I hope this new year of your life brings you everything your heart has been quietly wishing for. I hope you experience the kind of happiness that stays, the kind of love that feels safe, and the kind of success that makes you proud of yourself.</p>
+
+              <p>I hope we keep growing, laughing, collecting ridiculous stories, and creating memories that we’ll look back on years from now.</p>
+
+              <p>No matter how much life changes, I hope we never lose this little world of ours.</p>
+
+              <p class="letter-closing">Happy birthday, my person.<br /><span class="closing-heart">I love you endlessly. ♡</span></p>
+            </div>
+
+            <div class="letter-footer">
+              <button type="button" class="letter-ps-btn" id="letterPsBtn" aria-expanded="false">
+                <span aria-hidden="true">✦</span> tiny P.S.
+              </button>
+              <button type="button" class="btn-text-subtle" id="foldLetterBtn">
+                Fold back into envelope ↺
+              </button>
+            </div>
+
+            <p class="letter-ps-secret" id="letterPsSecret" hidden>
+              P.S. You really do make life infinitely better just by being in it. Never forget that.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Torn edge into Deep Burgundy Finale -->
+    <div class="torn-divider divider-to-finale" aria-hidden="true">
+      <svg viewBox="0 0 1440 60" preserveAspectRatio="none">
+        <path d="M0,32 L54,18 L112,34 L176,16 L242,32 L308,14 L374,30 L440,18 L508,36 L574,16 L640,30 L708,14 L774,34 L840,18 L906,32 L974,14 L1040,31 L1106,16 L1172,35 L1238,18 L1304,33 L1372,16 L1440,28 L1440,60 L0,60 Z" fill="#4b1826"/>
+      </svg>
+    </div>
+
+    <!-- ============================================================
+         SECTION 07 — THE FINAL SURPRISE
+         ============================================================ -->
+    <section class="section finale-section" id="surprise" aria-labelledby="finaleTitle">
+      <canvas id="confettiCanvas" class="confetti-canvas" aria-hidden="true"></canvas>
+
+      <div class="container finale-inner">
+        <span class="chapter-pill pill-finale reveal">Chapter 06 · The Finale</span>
+        <h2 id="finaleTitle" class="finale-title reveal">
+          Happy Birthday, <span class="title-italic">My Person</span> ♡
+        </h2>
+
+        <!-- Final fanned photo collage -->
+        <div class="finale-collage reveal" aria-label="Final favorite photos collage">
+          <figure class="finale-photo fp-1 js-lightbox-trigger" data-photo-index="4" tabindex="0" role="button" aria-label="View photo 5 in full size">
+            <img src="assets/photos/photo-05.jpg" alt="Rawdtyy sitting on a cream chair" loading="lazy" style="object-position: 50% 34%;" />
+          </figure>
+          <figure class="finale-photo fp-2 js-lightbox-trigger" data-photo-index="6" tabindex="0" role="button" aria-label="View photo 7 in full size">
+            <img src="assets/photos/photo-07.jpg" alt="Rawdtyy laughing by a vintage gallery wall" loading="lazy" style="object-position: 50% 35%;" />
+          </figure>
+          <figure class="finale-photo fp-3 js-lightbox-trigger" data-photo-index="7" tabindex="0" role="button" aria-label="View photo 8 in full size">
+            <img src="assets/photos/photo-08.jpg" alt="Rawdtyy turned laughing by an antique clock" loading="lazy" style="object-position: 50% 35%;" />
+          </figure>
+          <figure class="finale-photo fp-4 js-lightbox-trigger" data-photo-index="9" tabindex="0" role="button" aria-label="View photo 10 in full size">
+            <img src="assets/photos/photo-10.jpg" alt="Close-up warm portrait of Rawdtyy" loading="lazy" style="object-position: 50% 28%;" />
+          </figure>
+        </div>
+
+        <div class="finale-action reveal">
+          <button type="button" class="btn-surprise" id="surpriseBtn" aria-expanded="false" aria-controls="finalRevealCard">
+            <span id="surpriseBtnLabel">Press for your birthday surprise</span>
+            <span aria-hidden="true">✦</span>
+          </button>
+        </div>
+
+        <!-- Hidden final message revealed with confetti -->
+        <div class="final-reveal-card" id="finalRevealCard" hidden aria-live="polite">
+          <span class="reveal-ornament" aria-hidden="true">♡ · ✦ · ♡</span>
+          <p class="final-main-msg">
+            Here’s to more memories, more laughter, more inside jokes, and a lifetime of being in each other’s lives.
+          </p>
+          <p class="final-signature">
+            You’re stuck with me. No refunds. ♡
+          </p>
+          <button type="button" class="btn-replay-confetti" id="replayConfettiBtn">
+            Throw more confetti ✨
+          </button>
+        </div>
+      </div>
+
+      <footer class="site-footer">
+        <p>Made with endless love for <strong>Rawdtyy</strong> ♡</p>
+        <a href="#entrance" class="back-to-top">Back to the beginning ↑</a>
+      </footer>
+    </section>
+  </main>
+
+  <!-- ============================================================
+       FULL-SIZE PHOTO LIGHTBOX MODAL
+       ============================================================ -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lightboxCaption" hidden>
+    <div class="lightbox-backdrop" id="lightboxBackdrop"></div>
+    <div class="lightbox-dialog">
+      <div class="lightbox-topbar">
+        <span class="lightbox-counter" id="lightboxCounter">01 / 10</span>
+        <button type="button" class="lightbox-close" id="lightboxClose" aria-label="Close photo viewer">×</button>
+      </div>
+
+      <div class="lightbox-stage">
+        <button type="button" class="lightbox-nav lightbox-prev" id="lightboxPrev" aria-label="Previous photo">‹</button>
+        <figure class="lightbox-figure">
+          <img id="lightboxImg" src="" alt="" />
+          <figcaption id="lightboxCaption"></figcaption>
+        </figure>
+        <button type="button" class="lightbox-nav lightbox-next" id="lightboxNext" aria-label="Next photo">›</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Subtle toast notification for easter eggs -->
+  <div class="toast-banner" id="toastBanner" role="status" aria-live="polite" hidden></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
